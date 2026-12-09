@@ -1,11 +1,11 @@
 type Person = { initials: string; gradient: string };
 
 const people: Person[] = [
-  { initials: "MA", gradient: "from-orange-300 to-rose-400" },
-  { initials: "JK", gradient: "from-sky-300 to-indigo-400" },
-  { initials: "LO", gradient: "from-emerald-300 to-teal-500" },
-  { initials: "RS", gradient: "from-amber-200 to-orange-400" },
-  { initials: "TN", gradient: "from-fuchsia-300 to-purple-500" },
+  { initials: "MA", gradient: "from-lime-300 to-emerald-500" },
+  { initials: "JK", gradient: "from-teal-300 to-cyan-600" },
+  { initials: "LO", gradient: "from-emerald-300 to-green-600" },
+  { initials: "RS", gradient: "from-amber-200 to-lime-500" },
+  { initials: "TN", gradient: "from-green-300 to-teal-700" },
 ];
 
 function Avatar({
@@ -30,10 +30,9 @@ function Logo() {
   return (
     <a href="#" className="flex items-center gap-2">
       <span className="relative flex h-8 w-8 items-center justify-center rounded-xl bg-foreground">
-        <span className="h-3.5 w-3.5 rounded-full bg-ember" />
-        <span className="absolute bottom-1.5 h-1 w-4 rounded-full bg-background/30" />
+        <span className="h-4 w-4 rotate-45 rounded-tl-full rounded-br-full bg-sprout" />
       </span>
-      <span className="text-lg font-semibold tracking-tight">hearth</span>
+      <span className="text-lg font-semibold tracking-tight">grove</span>
     </a>
   );
 }
@@ -69,7 +68,7 @@ function PhoneMockup() {
   return (
     <div className="relative mx-auto w-[290px] sm:w-[310px]">
       {/* glow */}
-      <div className="absolute -inset-10 -z-10 rounded-full bg-gradient-to-tr from-ember/30 via-amber-200/40 to-sky/60 blur-3xl" />
+      <div className="absolute -inset-10 -z-10 rounded-full bg-gradient-to-tr from-leaf/30 via-lime-200/40 to-mint/60 blur-3xl" />
 
       <div className="rounded-[2.75rem] border border-foreground/10 bg-foreground p-2.5 shadow-2xl shadow-foreground/20">
         <div className="overflow-hidden rounded-[2.25rem] bg-background">
@@ -86,7 +85,7 @@ function PhoneMockup() {
           {/* app header */}
           <div className="flex items-center justify-between px-5 pb-3 pt-4">
             <span className="font-display text-2xl italic">Your circles</span>
-            <span className="h-7 w-7 rounded-full bg-gradient-to-br from-orange-300 to-rose-400" />
+            <span className="h-7 w-7 rounded-full bg-gradient-to-br from-lime-300 to-emerald-500" />
           </div>
 
           {/* stories row */}
@@ -94,7 +93,7 @@ function PhoneMockup() {
             {people.map((p, i) => (
               <div key={p.initials} className="flex flex-col items-center gap-1">
                 <span
-                  className={`rounded-full p-[2px] ${i < 3 ? "bg-gradient-to-tr from-ember to-amber-400" : "bg-foreground/10"}`}
+                  className={`rounded-full p-[2px] ${i < 3 ? "bg-gradient-to-tr from-leaf to-lime-400" : "bg-foreground/10"}`}
                 >
                   <Avatar person={p} size="h-10 w-10" />
                 </span>
@@ -111,7 +110,7 @@ function PhoneMockup() {
                 <p className="text-[10px] text-foreground/50">Sunday Hikers · 12m</p>
               </div>
             </div>
-            <div className="mt-3 h-36 overflow-hidden rounded-2xl bg-gradient-to-b from-sky to-emerald-200">
+            <div className="mt-3 h-36 overflow-hidden rounded-2xl bg-gradient-to-b from-sky-100 to-mint">
               <div className="relative h-full w-full">
                 <span className="absolute right-6 top-5 h-8 w-8 rounded-full bg-amber-100" />
                 <span className="absolute -bottom-6 -left-4 h-24 w-40 rounded-[50%] bg-moss/70" />
@@ -122,7 +121,7 @@ function PhoneMockup() {
               Made it to the ridge before the fog rolled in. Same time next week?
             </p>
             <div className="mt-2.5 flex items-center gap-3 text-[10px] text-foreground/50">
-              <span className="rounded-full bg-ember-soft px-2 py-0.5 font-medium text-ember">♥ 24</span>
+              <span className="rounded-full bg-leaf-soft px-2 py-0.5 font-medium text-leaf">♥ 24</span>
               <span>8 replies</span>
             </div>
           </div>
@@ -170,7 +169,7 @@ function PhoneMockup() {
               <span key={p.initials} className={`h-5 w-5 rounded-full bg-gradient-to-br ${p.gradient} ring-2 ring-foreground`} />
             ))}
           </div>
-          <span className="flex items-center gap-1 text-[10px] text-emerald-300">
+          <span className="flex items-center gap-1 text-[10px] text-sprout">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" /> 12 online
           </span>
         </div>
@@ -186,25 +185,25 @@ function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-16 px-6 pb-24 pt-16 lg:grid-cols-[1.1fr_1fr] lg:pt-24">
         <div>
           <span className="inline-flex items-center gap-2 rounded-full border border-foreground/10 bg-white px-3 py-1 text-xs font-medium text-foreground/70">
-            <span className="rounded-full bg-ember px-1.5 py-0.5 text-[10px] font-semibold text-white">New</span>
+            <span className="rounded-full bg-leaf px-1.5 py-0.5 text-[10px] font-semibold text-white">New</span>
             Voice replies are here
           </span>
 
           <h1 className="mt-6 font-display text-6xl leading-[0.95] tracking-tight sm:text-7xl lg:text-[5.5rem]">
             Social media that
             <br />
-            feels like <span className="italic text-ember">home.</span>
+            feels like <span className="italic text-leaf">home.</span>
           </h1>
 
           <p className="mt-6 max-w-md text-lg leading-relaxed text-foreground/70">
-            Hearth is a calmer place to share life with the people who matter. Small circles, real
+            Grove is a calmer place to share life with the people who matter. Small circles, real
             conversations, and a feed that actually ends.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
               href="#"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-ember px-6 font-medium text-white shadow-lg shadow-ember/30 transition-transform hover:-translate-y-0.5"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-leaf px-6 font-medium text-white shadow-lg shadow-leaf/30 transition-transform hover:-translate-y-0.5"
             >
               Start your circle
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden>
@@ -227,7 +226,7 @@ function Hero() {
             </div>
             <div className="text-sm leading-tight">
               <p className="font-semibold">120k+ people</p>
-              <p className="text-foreground/60">already gathering on Hearth</p>
+              <p className="text-foreground/60">already gathering on Grove</p>
             </div>
           </div>
         </div>
@@ -271,7 +270,7 @@ function Features() {
   return (
     <section id="features" className="mx-auto max-w-6xl px-6 py-28">
       <div className="max-w-2xl">
-        <p className="text-sm font-medium text-ember">Why Hearth</p>
+        <p className="text-sm font-medium text-leaf">Why Grove</p>
         <h2 className="mt-3 font-display text-5xl leading-tight tracking-tight sm:text-6xl">
           Less broadcasting. <span className="italic">More belonging.</span>
         </h2>
@@ -283,7 +282,7 @@ function Features() {
       <div className="mt-14 grid gap-4 md:grid-cols-6">
         {/* Circles - big card */}
         <div id="circles" className="relative overflow-hidden rounded-3xl bg-foreground p-8 text-background md:col-span-4">
-          <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-white/10 text-ember">
+          <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-white/10 text-sprout">
             <Icon d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-5a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" />
           </span>
           <h3 className="mt-6 text-2xl font-semibold tracking-tight">Circles, not followers</h3>
@@ -294,19 +293,19 @@ function Features() {
             {["Family", "Sunday Hikers", "Book Club", "Roomies", "Design Crew"].map((c, i) => (
               <span
                 key={c}
-                className={`rounded-full px-4 py-1.5 text-sm ${i === 1 ? "bg-ember text-white" : "bg-white/10 text-background/80"}`}
+                className={`rounded-full px-4 py-1.5 text-sm ${i === 1 ? "bg-sprout text-foreground font-medium" : "bg-white/10 text-background/80"}`}
               >
                 {c}
               </span>
             ))}
           </div>
           <div className="pointer-events-none absolute -bottom-24 -right-16 h-64 w-64 rounded-full border-[28px] border-white/5" />
-          <div className="pointer-events-none absolute -bottom-10 right-10 h-32 w-32 rounded-full border-[18px] border-ember/20" />
+          <div className="pointer-events-none absolute -bottom-10 right-10 h-32 w-32 rounded-full border-[18px] border-sprout/20" />
         </div>
 
         {/* Slow feed */}
-        <div className="rounded-3xl bg-ember-soft p-8 md:col-span-2">
-          <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-ember">
+        <div className="rounded-3xl bg-leaf-soft p-8 md:col-span-2">
+          <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-leaf">
             <Icon d="M12 6v6l4 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
           </span>
           <h3 className="mt-6 text-2xl font-semibold tracking-tight">A feed that ends</h3>
@@ -320,15 +319,15 @@ function Features() {
         </div>
 
         {/* Voice */}
-        <div className="rounded-3xl bg-sky p-8 md:col-span-2">
-          <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-indigo-500">
+        <div className="rounded-3xl bg-mint p-8 md:col-span-2">
+          <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-teal-600">
             <Icon d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Zm7 9a7 7 0 0 1-14 0m7 7v2" />
           </span>
           <h3 className="mt-6 text-2xl font-semibold tracking-tight">Voice replies</h3>
           <p className="mt-2 text-foreground/70">Sometimes a laugh says more than a comment ever could.</p>
           <div className="mt-6 flex h-12 items-center gap-[4px] rounded-2xl bg-white px-4">
             {[4, 8, 14, 9, 18, 12, 6, 15, 20, 11, 7, 13, 17, 9, 5, 10, 14, 8].map((h, i) => (
-              <span key={i} className="w-1 rounded-full bg-indigo-400" style={{ height: h }} />
+              <span key={i} className="w-1 rounded-full bg-teal-500" style={{ height: h }} />
             ))}
           </div>
         </div>
@@ -346,7 +345,7 @@ function Features() {
 
         {/* Memories */}
         <div className="rounded-3xl border border-foreground/10 bg-white p-8 md:col-span-2">
-          <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-amber-50 text-amber-600">
+          <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-lime-100 text-lime-700">
             <Icon d="M4 5h16v14H4zM4 15l4-4 4 4 3-3 5 5" />
           </span>
           <h3 className="mt-6 text-2xl font-semibold tracking-tight">Shared memories</h3>
@@ -361,7 +360,7 @@ function Features() {
 
 function Stats() {
   const stats = [
-    { value: "120k+", label: "people on Hearth" },
+    { value: "120k+", label: "people on Grove" },
     { value: "18k", label: "circles created" },
     { value: "0", label: "ads, ever" },
     { value: "4.9★", label: "average rating" },
@@ -385,11 +384,11 @@ function Testimonials() {
     {
       quote: "It's the only app my whole family actually uses. Grandma posts more than I do now.",
       name: "Maya A.",
-      role: "Family circle, 14 members",
+      role: "Family circle, 14 mleafs",
       person: people[0],
     },
     {
-      quote: "I deleted three apps after joining. Hearth gave me back the part of social media I liked.",
+      quote: "I deleted three apps after joining. Grove gave me back the part of social media I liked.",
       name: "Jun K.",
       role: "Book Club organizer",
       person: people[1],
@@ -404,7 +403,7 @@ function Testimonials() {
   return (
     <section id="stories" className="mx-auto max-w-6xl px-6 py-28">
       <h2 className="text-center font-display text-5xl tracking-tight sm:text-6xl">
-        Loved by <span className="italic text-ember">real</span> people
+        Loved by <span className="italic text-leaf">real</span> people
       </h2>
       <div className="mt-14 grid gap-4 md:grid-cols-3">
         {quotes.map((q, i) => (
@@ -430,9 +429,9 @@ function Testimonials() {
 function CTA() {
   return (
     <section className="mx-auto max-w-6xl px-6 pb-24">
-      <div className="relative overflow-hidden rounded-[2.5rem] bg-ember px-8 py-20 text-center text-white">
-        <div className="pointer-events-none absolute -left-20 -top-20 h-72 w-72 rounded-full bg-amber-300/40 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-24 -right-10 h-80 w-80 rounded-full bg-rose-500/50 blur-3xl" />
+      <div className="relative overflow-hidden rounded-[2.5rem] bg-leaf px-8 py-20 text-center text-white">
+        <div className="pointer-events-none absolute -left-20 -top-20 h-72 w-72 rounded-full bg-sprout/40 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-24 -right-10 h-80 w-80 rounded-full bg-emerald-900/40 blur-3xl" />
         <div className="relative">
           <h2 className="mx-auto max-w-2xl font-display text-5xl leading-tight tracking-tight sm:text-7xl">
             Pull up a chair. <span className="italic">Your people are waiting.</span>
@@ -476,7 +475,7 @@ function Footer() {
         <div>
           <Logo />
           <p className="mt-4 max-w-xs text-sm text-foreground/60">
-            A warmer corner of the internet for the people you love.
+            A greener corner of the internet for the people you love.
           </p>
         </div>
         {cols.map((c) => (
@@ -495,7 +494,7 @@ function Footer() {
         ))}
       </div>
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 border-t border-foreground/5 px-6 py-6 text-xs text-foreground/50 sm:flex-row">
-        <p>© 2026 Hearth Social, Inc.</p>
+        <p>© 2026 Grove Social, Inc.</p>
         <p>Made with care, not algorithms.</p>
       </div>
     </footer>

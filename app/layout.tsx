@@ -20,9 +20,9 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Hearth — a social space for your people",
+  title: "Grove — a social space for your people",
   description:
-    "Hearth is a calmer social network built around small circles, real conversations, and no endless scroll.",
+    "Grove is a calmer social network built around small circles, real conversations, and no endless scroll.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
